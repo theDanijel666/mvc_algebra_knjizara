@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="algebra_knjizara_models/algebra_knjizara_models.csproj" />
+  <Project Path="algebra_knjizara_repo/algebra_knjizara_repo.csproj" />
+  <Project Path="mvc_algebra_knjizara/mvc_algebra_knjizara.csproj" />
+  <Project Path="mvc_algebra_knjizara_tests/mvc_algebra_knjizara_tests.csproj" />
+</Solution>
