@@ -19,6 +19,9 @@
                 @Html.DisplayNameFor(model => model.Title)
             </th>
             <th>
+                @Html.DisplayNameFor(model=>model.Author)
+            </th>
+            <th>
                 @Html.DisplayNameFor(model => model.DateOfIssue)
             </th>
             <th>
@@ -35,6 +38,12 @@
             </td>
             <td>
                 @Html.DisplayFor(modelItem => item.Title)
+            </td>
+            <td>
+                @* @Html.DisplayFor(modelItem=>item.Author)
+                @item.Author.ToString() *@
+                @* @Html.Partial("_AuthorImePrezime",item.Author) *@
+                <partial name="/Views/Partial/_AuthorImePrezime.cshtml" model="item.Author" />
             </td>
             <td>
                 @Html.DisplayFor(modelItem => item.DateOfIssue)

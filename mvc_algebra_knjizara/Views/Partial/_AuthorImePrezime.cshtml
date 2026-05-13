@@ -1,0 +1,8 @@
+﻿@model algebra_knjizara_models.Model.Author
+@* @{
+    var repo = new algebra_knjizara_repo.KnjizaraRepo();
+    var autor = repo.GetAuthor(2);
+} *@
+
+@Html.DisplayFor(model => model.FirstName) @Html.DisplayFor(model => model.LastName)
+
